@@ -17,5 +17,5 @@ Shaping a nozzle wall as a **constrained optimization** — the shortest possibl
 ---
 
 ### 📫 Reach me
-- ✉️ [jrr.raghuvir@gmail.com](mailto:jrr.raghuvir@gmail.com)
+- ✉️ [raghuvir.jonnagiri@gmail.com](mailto:raghuvir.jonnagiri@gmail.com)
 - 🌐 [raghuvirjonnagiri.github.io](https://RaghuvirJonnagiri.github.io/)
